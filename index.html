@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicken Peace | Beranda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">🍗</span>
+        <span class="brand-text">
+          <strong>Chicken Peace</strong>
+          <small>crispy, happy, tasty!</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="menu.html" class="nav-pesanan">
+          Pesanan <span class="cart-badge" id="navCartCount">0</span>
+        </a>
+        <a href="transaksi.html">Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner Hero Pink -->
+    <section class="container hero-wrap">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <p class="hero-kicker">WELCOME TO CHICKEN PEACE</p>
+          <h1>Ayam crispy,<br /><span>hari jadi happy!</span></h1>
+          <p class="hero-subtitle">
+            Nikmati ayam renyah dan paket favorit dengan harga bersahabat.
+          </p>
+          <a href="menu.html" class="btn-pink">Lihat Menu &rarr;</a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-circle">
+            <img
+              src="assets/hero-chicken.jpg"
+              alt="Ayam crispy Chicken Peace"
+              class="hero-circle-img"
+              onerror="this.style.display='none'; document.getElementById('heroCircleFallback').style.display='flex';"
+            />
+            <div class="hero-circle-fallback" id="heroCircleFallback">
+              <span class="circle-stamp">GORENG CRISPY</span>
+              <span class="circle-emoji">🍗</span>
+              <small>Chicken Peace</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Favorit / Preview Menu -->
+    <section class="container favorite-section">
+      <div class="section-top">
+        <div>
+          <p class="section-kicker">PILIH FAVORITMU</p>
+          <h2>Menu Chicken Peace</h2>
+        </div>
+        <span class="pill-badge">Fresh &amp; crispy ♡</span>
+      </div>
+
+      <div id="homeFeaturedMenu" class="featured-grid"></div>
+
+      <div class="center-cta">
+        <a href="menu.html" class="btn-pink-outline">Kelola Pesanan &amp; Checkout</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Chicken Peace — crispy, happy, tasty! (UAS Pemrograman Web 1 • Absen 10)</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="menu.html">Pesanan</a>
+        <a href="transaksi.html">Transaksi</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

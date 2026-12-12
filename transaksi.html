@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicken Peace | Riwayat Transaksi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">🍗</span>
+        <span class="brand-text">
+          <strong>Chicken Peace</strong>
+          <small>crispy, happy, tasty!</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Beranda</a>
+        <a href="menu.html" class="nav-pesanan">
+          Pesanan <span class="cart-badge" id="navCartCount">0</span>
+        </a>
+        <a href="transaksi.html" class="active">Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-section">
+    <div class="section-top">
+      <div>
+        <p class="section-kicker">REKAP PENJUALAN</p>
+        <h1>Riwayat Transaksi Chicken Peace</h1>
+      </div>
+      <span class="pill-badge">Fresh &amp; crispy ♡</span>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span>Total Transaksi</span>
+        <strong id="totalOrdersCount">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Total Pendapatan (Incl. PPN)</span>
+        <strong id="totalRevenueText">Rp 0</strong>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" id="searchTransaction" placeholder="Cari kode transaksi atau nama pelanggan..." />
+      <select id="filterPayment">
+        <option value="all">Semua Pembayaran</option>
+        <option value="Tunai">Tunai</option>
+        <option value="QRIS">QRIS</option>
+        <option value="Transfer Bank">Transfer Bank</option>
+      </select>
+      <button type="button" id="resetHistoryBtn" class="btn-danger">Hapus Semua</button>
+    </div>
+
+    <div class="table-responsive">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Kode</th>
+            <th>Waktu</th>
+            <th>Pelanggan</th>
+            <th>Tipe &amp; Lokasi</th>
+            <th>Item Pesanan</th>
+            <th>Pembayaran</th>
+            <th>Total</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="transactionTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Chicken Peace — crispy, happy, tasty! (UAS Pemrograman Web 1 • Absen 10)</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="menu.html">Pesanan</a>
+        <a href="transaksi.html">Transaksi</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
